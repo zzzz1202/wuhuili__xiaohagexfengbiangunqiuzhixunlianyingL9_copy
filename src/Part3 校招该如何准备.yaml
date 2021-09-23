@@ -212,10 +212,11 @@ $schema: Dialog
     - 发言:
         谁: 小哈哥
         说:
-        - 看起来领导者的权利是最大的，不过正如著名电影蜘蛛侠里面所说：
+        - 看起来领导者的权利是最大的，不过正如电影《蜘蛛侠》里面所说：
         
     - 引用: 
-        文本: With great power comes great responsibility 权利越大，责任越大
+        文本: With great power comes great responsibility.（权利越大，责任越大。）
+
         出处: 《蜘蛛侠》
 
     - 发言:
