@@ -196,10 +196,19 @@ $schema: Dialog
         说: 
         - 因为群面中，最常见的形式就是**无领导小组讨论**，所以下面我会重点介绍。
         - 无领导小组里面其实有几个常见的角色，每个角色承担的作用都是不一样的。
-        - 接下来我和大家介绍4个常见的角色并且他们的特点是什么。
 
     - 图片:
         地址: https://res.pandateacher.com/RRQHDZFR1631157694980.jpeg
+
+    - 发言:
+        谁: 小哈哥
+        说:      
+        - 接下来我和大家介绍4个常见的角色并且他们的特点是什么。
+
+
+
+    - 图片: 
+        地址: https://res.pandateacher.com/YTVMW4OF1631157694882.jpeg
 
     - 发言:
         谁: 小哈哥
@@ -216,7 +225,7 @@ $schema: Dialog
         
     - 引用: 
         文本: With great power comes great responsibility.（权利越大，责任越大。）
-        
+
 
         出处: 《蜘蛛侠》
 
@@ -226,8 +235,7 @@ $schema: Dialog
         - 这就意味着，如果你发挥好的话，通过的概率也更大。
         - 但是，如果你没有带领好团队解决问题，你不通过的概率也很大，因为你没有承担起你作为leader这个角色所应该承担的责任。
 
-    - 图片: 
-        地址: https://res.pandateacher.com/YTVMW4OF1631157694882.jpeg
+
 
     - 发言:
         谁: 小哈哥
