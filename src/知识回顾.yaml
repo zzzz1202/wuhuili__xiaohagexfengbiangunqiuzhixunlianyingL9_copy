@@ -103,6 +103,12 @@ $schema: Slideshow
              ###Part3 校招该如何准备
             对齐: 居中
         - 换行:
+
+        - 图片:
+            路径: https://res.pandateacher.com/D2PQTPU51631157695048.jpeg
+            尺寸: 6
+            对齐: 居中
+            
         - 文本:
             内容: |
              ####3.1 校招准备流程
