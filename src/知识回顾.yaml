@@ -177,6 +177,7 @@ $schema: Slideshow
 
         - 文本:
             内容: ⚠在无领导小组面试里面经常会出现的2个雷区
+            对齐: 居左
 
         - 图片:
             路径: https://res.pandateacher.com/2ISM9EHC1631182837644.jpeg
